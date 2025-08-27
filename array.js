@@ -1,0 +1,25 @@
+// question 08: Array Related Question 
+
+/*
+1. Alert the number of items in an array, using the correct Array property: 
+
+const cars = ["Volvo", "Jeep", "Mercedes"];
+
+
+2. Change the first item of Brand to "Ford".
+
+	const Brand = ["Volvo", "Jeep", "Mercedes"]; 
+
+*/
+
+// Answer to the Question no. : 08
+
+const cars = ["Volvo", "Jeep", "Mercedes"];
+console.log(cars.length);
+alert(cars.length);
+
+
+const Brand = ["Volvo", "Jeep", "Mercedes"];
+Brand[0] = "Ford";
+
+console.log(Brand);
